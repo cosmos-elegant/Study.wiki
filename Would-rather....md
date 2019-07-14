@@ -12,16 +12,16 @@ I'd rather you did't say it now.
 I'd rather you gone out now.    
 # 3    
 I'd rather you hadn't told him the news that day   
-I'd rather you hadn't did it that day.     
-I'd rather you hadn't  it that day.    
+I'd rather you hadn't done it that day.     
+I'd rather you hadn't played it that day.    
 I'd rather you had flew on the sky that day.     
-I'd rather you hadn't ate it that day.   
+I'd rather you hadn't eaten it that day.   
 # 4  
-I'd rather i have eat it that day.  
-I'd rather I have fly to the sky that day.  
-I'd rather i have not fly to the sky that day.  
-I'd rather i have not eat it that day.  
-I'd rather i have eat ham that day.
+I'd rather i have eaten it that day.  
+I'd rather I have flew to the sky that day.  
+I'd rather i have not flew to the sky that day.  
+I'd rather i have not eaten it that day.  
+I'd rather i have eaten ham that day.
 
 
 
