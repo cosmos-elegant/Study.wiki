@@ -1,7 +1,7 @@
 # 1    
 I would rather sleep at home than go out for a lunch.  
 I would rather go out for a walk than go to the cinema.      
-The children would rather go out than fly a kite.    
+The children would rather fishing than fly a kite.    
 I would rather eat fish than eat rat.  
 I would rather fly on the sky than take a air.  
 # 2  
